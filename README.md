@@ -31,7 +31,7 @@ STATUS     = [ONLINE]
 
 ---
 
-## `root@clvami:~# ls ./arsenal`
+## Arsenal
 
 <div align="center">
 
@@ -48,7 +48,7 @@ STATUS     = [ONLINE]
 
 ---
 
-## `root@clvami:~# ./projects --list`
+## Projects
 
 <div align="center">
 
@@ -63,7 +63,7 @@ STATUS     = [ONLINE]
 
 ---
 
-## `root@clvami:~# ./stats.sh`
+## Stats
 
 <div align="center">
 
