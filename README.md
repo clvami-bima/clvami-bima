@@ -25,11 +25,11 @@ clvami
 
 $ cat profile.conf
 NAME       = Bima Yudha Pratama
-EDU        = Informatics @ Universitas Ahmad Dahlan
+EDU        = Informatics | Universitas Ahmad Dahlan
 FOCUS      = Pentest | Digital Forensics | Linux Hardening
 FRAMEWORK  = PTES | OWASP | MITRE ATT&CK
-LAB        = Kali Linux + Docker (isolated lab only)
-COMMUNITY  = Robotic Development Community (ABU Robocon 2025/2026)
+LAB        = (isolated lab)
+COMMUNITY  = Robotic Development Community 
 WEBSITE    = https://clvami-workspace.vercel.app
 STATUS     = [ONLINE]
 ```
