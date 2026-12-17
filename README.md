@@ -2,13 +2,16 @@
 
 <img src="./assets/banner.svg" alt="clvami terminal banner" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=00FF41&background=00000000&center=true&vCenter=true&width=700&lines=%5B%2B%5D+Cybersecurity+Enthusiast;%5B%2B%5D+Active+in+Linux+Kernel;%5B%2B%5D+Frontend+%7C+Fullstack+Developer;%5B%2B%5D+Informatics+%40+UAD" alt="typing"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=00FF41&background=00000000&center=true&vCenter=true&width=700&lines=%5B%2B%5D+Penetration+Testing;%5B%2B%5D+Digital+Forensics+%26+Network+Analysis;%5B%2B%5D+Linux+Server+Hardening;%5B%2B%5D+MITRE+ATT%26CK+Threat+Mapping" alt="typing"/>
 
 <br/>
 
 ![Followers](https://img.shields.io/github/followers/clvami-bima?style=for-the-badge&logo=github&logoColor=00ff41&labelColor=000000&color=00ff41)
-![Linux](https://img.shields.io/badge/Linux-000000?style=for-the-badge&logo=linux&logoColor=00ff41)
-![Kali](https://img.shields.io/badge/Cyber_Security-000000?style=for-the-badge&logo=kalilinux&logoColor=00ff41)
+![Kali](https://img.shields.io/badge/Kali_Linux-000000?style=for-the-badge&logo=kalilinux&logoColor=00ff41)
+![Burp](https://img.shields.io/badge/Burp_Suite-000000?style=for-the-badge&logo=burpsuite&logoColor=00ff41)
+![Wireshark](https://img.shields.io/badge/Wireshark-000000?style=for-the-badge&logo=wireshark&logoColor=00ff41)
+![Docker](https://img.shields.io/badge/Docker-000000?style=for-the-badge&logo=docker&logoColor=00ff41)
+![Python](https://img.shields.io/badge/Python-000000?style=for-the-badge&logo=python&logoColor=00ff41)
 
 </div>
 
@@ -22,8 +25,10 @@ clvami
 
 $ cat profile.conf
 NAME       = Bima Yudha Pratama
-ROLE       = Informatics Student @ Universitas Ahmad Dahlan
-FOCUS      = Cybersecurity | Linux Kernel | Web Development
+EDU        = Informatics @ Universitas Ahmad Dahlan
+FOCUS      = Pentest | Digital Forensics | Linux Hardening
+FRAMEWORK  = PTES | OWASP | MITRE ATT&CK
+LAB        = Kali Linux + Docker (isolated lab only)
 WEBSITE    = https://clvami-workspace.vercel.app
 STATUS     = [ONLINE]
 ```
