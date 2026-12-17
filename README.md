@@ -86,6 +86,6 @@ STATUS     = [ONLINE]
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=00ff41&height=90&section=footer&fontColor=000000" width="100%"/>
 
-`// "The only truly secure system is one that is powered off." //`
+`// "sudo poweroff." //`
 
 </div>
