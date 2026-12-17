@@ -80,31 +80,41 @@ STATUS     = [ONLINE]
 
 <img src="./assets/divider.svg" width="100%"/>
 
-## [ FEATURED LABS ]
+## [ PROJECTS ]
 
-> Semua pengujian dilakukan di lab terisolasi pada aplikasi milik sendiri dengan data sintetis.
+> All security testing was done in isolated labs on self-owned applications with synthetic data. No production or third-party systems were tested.
 
-| Project | Fokus | Tools |
-|---|---|---|
-| **NusaPay** | Pentest web app + REST API, remediation, retest (20 findings) | PTES, OWASP API Top 10, Nuclei, FFUF, ZAP |
-| **CBT Web Application** | Pentest & analisis integritas ujian (10 findings) | PTES, OWASP Top 10, Docker, MariaDB |
-| **VaultBox** | Web app security assessment + monitoring | Burp Suite, FFUF, Suricata |
-| **OPERATION: PHANTOM TRACE** | Pentest + digital investigation, timeline, ATT&CK mapping | SQLi, XSS, OWASP ZAP, PCAP |
-| **CYBER SHIELD** | Controlled DoS simulation + rate limiting | Python, Nginx, Docker Compose |
-| **Ubuntu Server Hardening** | Deployment + hardening server Payroll | Fail2ban, AppArmor, Apache2, PostgreSQL |
-| **MITRE ATT&CK Mapping** | Threat intel mapping + visualisasi | Python, STIX 2.1, ATT&CK Navigator |
-| **Forensics & Log Analysis** | File, network, dan log forensics | Autopsy, Wireshark, TShark, Auditd |
+### Penetration Testing & Security Assessment
+
+| Project | Summary | Tools | Docs |
+|---|---|---|---|
+| **NusaPay** | Web app + REST API pentest, remediation, and retest. 20 findings (3 Critical); all Critical fixed and passed retest | PTES, OWASP WSTG, OWASP API Top 10, Nuclei, FFUF, ZAP, Docker Compose, Nginx | [PDF](https://clvami-workspace.vercel.app/assets/docs/nusapay-penetration-testing.pdf) |
+| **CBT Web Application** | Pentest and exam integrity analysis. 10 findings (3 High), 6 fixed and verified | PTES, OWASP Top 10, PHP, Apache, MariaDB, Docker | [PDF](https://clvami-workspace.vercel.app/assets/docs/cbt-penetration-test.pdf) |
+| **VaultBox** | Assessment covering path traversal, Host Header Injection, HTTP Parameter Pollution, CSRF validation, plus Suricata monitoring | PTES, Burp Suite, FFUF, Metasploit (auxiliary), Suricata | [PDF](https://clvami-workspace.vercel.app/assets/docs/vaultbox-security-assessment.pdf) |
+| **OPERATION: PHANTOM TRACE** | SQL Injection and Reflected XSS on an intentionally vulnerable PHP app, enumeration, PCAP analysis, timeline reconstruction, ATT&CK mapping | Kali Linux, Docker, OWASP ZAP | [PDF](https://clvami-workspace.vercel.app/assets/docs/operation-phantom-trace.pdf) |
+| **Payroll Admin Security Assessment** | Gray-box test. 5 findings (BOLA/IDOR, RBAC, input validation, credential exposure, containers), 4 remediated, retested, 8 ATT&CK techniques mapped | Burp Suite, Docker Hardening | [PDF](https://clvami-workspace.vercel.app/assets/docs/payroll-security-assessment.pdf) |
+| **CYBER SHIELD** | Controlled DoS simulation with safety limits and Nginx rate limiting. After mitigation 25 of 29 requests (86.21%) were rejected with HTTP 429 | Python, Nginx, Docker Compose | [PDF](https://clvami-workspace.vercel.app/assets/docs/cyber-shield-rate-limiting.pdf) |
+
+### Server Hardening, Forensics & Threat Intel
+
+| Project | Summary | Tools | Docs |
+|---|---|---|---|
+| **Ubuntu Server Deployment & Hardening** | Payroll app on Ubuntu Server 26.04 LTS (VirtualBox): Fail2ban, kernel parameters, AppArmor, strict web directory permissions, checksummed DB backup | Apache2, PostgreSQL, Fail2ban, AppArmor | [PDF](https://clvami-workspace.vercel.app/assets/docs/ubuntu-server-hardening.pdf) |
+| **MITRE ATT&CK Threat Intelligence Mapping** | Six techniques mapped to Execution, Discovery, Collection; CSV and JSON layer generated and visualized | Python, STIX 2.1, ATT&CK Navigator | [PDF](https://clvami-workspace.vercel.app/assets/docs/mitre-attack-threat-intelligence.pdf) |
+| **Network Forensics** | DNS and ICMP traffic capture and analysis, evidence preserved in PCAPNG | Wireshark, TShark | [PDF](https://clvami-workspace.vercel.app/assets/docs/network-forensics.pdf) |
+| **File Forensics** | FAT disk image analysis: filesystem structures, metadata, timestamps, deleted-file entries | Autopsy 2.24, The Sleuth Kit | [PDF](https://clvami-workspace.vercel.app/assets/docs/file-forensics.pdf) |
+| **Linux File Activity Monitoring** | Audit rules, simulated file activity, event analysis, and reports | Auditd, auditctl, ausearch, aureport | [PDF](https://clvami-workspace.vercel.app/assets/docs/auditd-log-analysis.pdf) |
+
+### Development, Robotics & AI
+
+| Project | Summary | Tools | Docs |
+|---|---|---|---|
+| **Payroll Admin Full-Stack & Testing** | Team project (3 members), primary contributor. JWT auth with RBAC, payroll snapshots, PDF salary slips, Postman, unit tests, Playwright E2E, GitHub Actions CI | React, Vite, Tailwind, TypeScript, Node.js, Express, Prisma, PostgreSQL | [GitHub](https://github.com/clvami-bima/repo-khusus-tugas) |
+| **ABU Robocon Asia-Pacific 2025/2026** | Computer vision for robotics: about 2,000 image dataset prepared, YOLOv8 training support, ESP32 platform testing, sensor monitoring with LCD | Python, Ultralytics YOLOv8, LabelMe, ESP32, Arduino IDE | [PDF](https://clvami-workspace.vercel.app/assets/docs/robotic-development-experience.pdf) |
 
 <div align="center">
 
-[![Semua project](https://img.shields.io/badge/Lihat_semua_project-000000?style=for-the-badge&logo=vercel&logoColor=00ff41)](https://clvami-workspace.vercel.app/project.html)
-
-<a href="https://github.com/clvami-bima/payroll-admin-fullstack">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=clvami-bima&repo=payroll-admin-fullstack&theme=dark&bg_color=000000&border_color=00ff41&title_color=00ff41&text_color=c9d1d9&icon_color=00ff41" />
-</a>
-<a href="https://github.com/clvami-bima/repo-khusus-tugas">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=clvami-bima&repo=repo-khusus-tugas&theme=dark&bg_color=000000&border_color=00ff41&title_color=00ff41&text_color=c9d1d9&icon_color=00ff41" />
-</a>
+[![All projects](https://img.shields.io/badge/View_full_portfolio-000000?style=for-the-badge&logo=vercel&logoColor=00ff41)](https://clvami-workspace.vercel.app/project.html)
 
 </div>
 
@@ -112,31 +122,14 @@ STATUS     = [ONLINE]
 
 ## [ CERTIFICATIONS ]
 
-```text
-[+] Digital Forensics & Incident Investigation   Red Team Leaders   Dec 2026
-[+] Physical PenTest Fundamentals                Red Team Leaders   Dec 2026
-[+] MikroTik Certified Network Associate (MTCNA) MikroTik           Apr 2023
-[+] Gemini Certified Student (University)        Google for Edu     Oct 2026
-```
-
-<img src="./assets/divider.svg" width="100%"/>
-
-## [ STATS ]
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=clvami-bima&show_icons=true&hide_rank=true&bg_color=000000&border_color=00ff41&title_color=00ff41&text_color=c9d1d9&icon_color=00ff41" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=clvami-bima&layout=compact&bg_color=000000&border_color=00ff41&title_color=00ff41&text_color=c9d1d9" />
-
-<br/>
-
-<img src="https://streak-stats.demolab.com?user=clvami-bima&background=000000&border=00FF41&stroke=00FF41&ring=00FF41&fire=00FF41&currStreakLabel=00FF41&sideLabels=C9D1D9&currStreakNum=C9D1D9&sideNums=C9D1D9&dates=8B949E" />
-
-<br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=clvami-bima&bg_color=000000&color=00ff41&line=00ff41&point=ffffff&area=true&area_color=00ff41&hide_border=true&title_color=00ff41" width="100%"/>
-
-</div>
+| Certificate | Issuer | Date | Verify |
+|---|---|---|---|
+| **Digital Forensics & Incident Investigation** | Red Team Leaders | 11 Dec 2026 | [Link](https://courses.redteamleaders.com/completion/c84488c134bf8720) |
+| **Physical PenTest Fundamentals** | Red Team Leaders | 11 Dec 2026 | [Link](https://courses.redteamleaders.com/completion/be4f48dc9ce98875) |
+| **Gemini Certified Student (University)** | Google for Education | 31 Oct 2026 (valid until 31 Oct 2029) | - |
+| **MikroTik Certified Network Associate (MTCNA)** | MikroTik | Apr 2023 | - |
+| **Computer and Network Engineering Competency** (Cisco Packet Tracer, final score 90.46) | Cisco | May 2023 | - |
+| **Industrial Internship, Network Technical Support** | Gunungkidul Regency Communications and Informatics Office | 10 Jan - 8 Apr 2022 | - |
 
 <img src="./assets/divider.svg" width="100%"/>
 
